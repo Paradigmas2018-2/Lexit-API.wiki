@@ -1,1 +1,2 @@
 - [Homepage](https://github.com/Paradigmas2018-2/Lexit-API/wiki)
+- [Lexicon](https://github.com/Paradigmas2018-2/Lexit-API/wiki/Lexicon)

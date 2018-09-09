@@ -1,0 +1,1 @@
+- [Homepage](https://github.com/Paradigmas2018-2/Lexit-API/wiki)
